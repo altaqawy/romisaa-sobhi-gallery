@@ -184,3 +184,60 @@ body{background:var(--lav-paper);color:var(--lav-ink)}
 .lav-dialog-footer a{font-weight:700;font-size:12px;border-bottom:1px solid #65557e;color:#65557e}
 .lavender-home .v4-rail.dragging{scroll-snap-type:none}
 @media(max-width:380px){.lav-intro h1{font-size:35px}.lav-actions{gap:8px}.lav-btn,.lav-link{font-size:11px}.lav-small-photo{font-size:10px}}
+
+/* Full bleed photographic opening */
+.lavender-home{--mast:86px;--gutter:6vw;background:#f6f3fa}
+.lavender-home .site-header{position:fixed;inset:0 0 auto;background:transparent;backdrop-filter:none}
+.lavender-home .site-header.is-scrolled{background:#f9f7fceF;backdrop-filter:blur(18px)}
+.lavender-home .head-inner{height:var(--mast);width:100%;padding:0 var(--gutter);background:none;border:none;margin:0;border-radius:0}
+.lavender-home .cart-trigger{background:#ffffffa8}
+.silk{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(120deg,#d2c7e6,#f5f1fa 74%,#e1d7f1);min-height:max(635px,100svh);display:flex;align-items:center;padding:calc(var(--mast) + 24px) var(--gutter) 100px}
+.silk-art{position:absolute;inset:0 auto 0 0;width:68%;z-index:-1;mask-image:linear-gradient(90deg,black 53%,transparent 100%);touch-action:pan-y pinch-zoom}
+.silk-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:48% 48%;opacity:0;transition:opacity .85s ease,scale 1.35s var(--lav-ease);scale:1.08;transform:translateY(var(--slide,0px)) scale(1.04);user-select:none}
+.silk-art img.chosen{opacity:1;scale:1}
+.silk:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(#f5f1fae8,transparent 23%),radial-gradient(ellipse 65% 24% at 9% 100%,#221833a8,transparent)}
+.silk-copy{width:46%;padding-block:12px}
+.silk-copy h1{font:500 clamp(76px,7.5vw,152px)/1.24 'Noto Naskh Arabic',serif;color:#292338;margin:0;letter-spacing:normal}
+.silk-copy em{color:#746097;font-style:normal;display:inline-block}
+.silk-copy p{color:#514860;font-size:clamp(15px,1.21vw,22px);margin:14px 0 32px}
+.silk-links,.silk-picker,.silk-down{display:flex;align-items:center;gap:24px}
+.silk-links .lav-btn{padding:9px 24px 9px 10px;gap:23px;font-size:14px}
+.silk-links .lav-link{font-size:14px}
+.silk-picker{position:absolute;bottom:6%;left:var(--gutter);gap:9px;color:white}
+.silk-picker[hidden]{display:none}
+.silk-picker button{font:23px Arial;width:46px;height:46px;border-radius:50%;background:#251a392e;border:1px solid #ffffffa6;color:white;cursor:pointer;transition:.25s}
+.silk-picker button:hover{background:white;color:#493760}
+.silk-picker span{font-size:14px;font-weight:600;margin-left:10px;text-shadow:0 1px 6px #221833}
+.silk-down{position:absolute;bottom:6%;right:var(--gutter);gap:14px;font-size:13px;color:#524168}
+.silk-down span{font:28px Arial;transition:translate .3s}
+.silk-down:hover span{translate:0 5px}
+#lav-collections{scroll-margin-top:var(--mast)}
+.lavender-home .preview-strip{font-size:12px;padding:10px}
+@media(min-width:1081px){.lavender-home .site-header .navlinks a{font-size:clamp(13px,.92vw,17px)}}
+@media(max-width:1080px){.lavender-home{--mast:72px;--gutter:4vw}.silk-copy{width:49%}.silk-links{gap:14px}.silk-copy h1{font-size:7.9vw}}
+@media(max-width:760px), (max-aspect-ratio:4/5){
+.lavender-home{--mast:66px;--gutter:5vw}
+.silk{flex-direction:column;justify-content:flex-start;padding:calc(var(--mast) + 3svh) 12px 0;min-height:max(100svh,690px);background:linear-gradient(140deg,#eee7fa,#faf7fc 45%,#e1d6f0)}
+.silk-copy{width:100%;text-align:center;padding:0}
+.silk-copy h1{font-size:clamp(49px,min(15.6vw,8.5svh),98px);line-height:1.18}
+.silk-copy p{font-size:clamp(13px,3.55vw,19px);margin:10px 0 18px}
+.silk-links{justify-content:center;gap:5vw}
+.silk-links .lav-btn,.silk-links .lav-link{font-size:clamp(11px,3vw,15px)}
+.silk-links .lav-btn{gap:10px;padding:6px 14px 6px 7px;min-height:44px}
+.silk-art{inset:auto 0 0;width:100%;height:60%;mask-image:linear-gradient(transparent,black 30%)}
+.silk:after{background:linear-gradient(transparent 77%,#2116328c)}
+.silk-down{display:none}
+.silk-picker{bottom:24px;left:50%;transform:translateX(-50%);white-space:nowrap}
+.silk-picker button{width:44px;height:44px}
+}
+@media(prefers-reduced-motion:no-preference){
+.silk-copy h1,.silk-copy p,.silk-links{animation:unfold 1.05s var(--lav-ease) backwards}
+.silk-copy p{animation-delay:.12s}.silk-links{animation-delay:.22s}
+@keyframes unfold{from{opacity:0;transform:translateY(24px);filter:blur(5px)}}
+}
+@media(prefers-reduced-motion:reduce){.silk-art img{transition:none}}
+.lavender-home .head-inner{max-width:none}
+@media(max-width:760px),(max-aspect-ratio:4/5){
+ .silk-picker{left:auto;right:5vw;transform:none}
+ .silk-picker span{font-size:12px;margin-left:2px}
+}
