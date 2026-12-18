@@ -5,6 +5,8 @@
 */
 (()=>{
   'use strict';
+  // Temporarily disable the floating contact dock.
+  if(window.ROMISAA_CONTACT_DOCK_ENABLED !== true) return;
   const doc=document;
   if(doc.getElementById('rs-contact-dock'))return;
   const FACEBOOK='https://www.facebook.com/share/19eVdtiYUx/';
