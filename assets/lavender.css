@@ -203,7 +203,7 @@ body{background:var(--lav-paper);color:var(--lav-ink)}
 .silk-links,.silk-picker,.silk-down{display:flex;align-items:center;gap:24px}
 .silk-links .lav-btn{padding:9px 24px 9px 10px;gap:23px;font-size:14px}
 .silk-links .lav-link{font-size:14px}
-.silk-picker{position:absolute;bottom:6%;left:var(--gutter);gap:9px;color:white}
+.silk-picker{position:absolute;bottom:6%;left:max(116px,var(--gutter));gap:9px;color:white}
 .silk-picker[hidden]{display:none}
 .silk-picker button{font:23px Arial;width:46px;height:46px;border-radius:50%;background:#251a392e;border:1px solid #ffffffa6;color:white;cursor:pointer;transition:.25s}
 .silk-picker button:hover{background:white;color:#493760}
