@@ -35,7 +35,7 @@
   for(const name of ['pointerup','pointercancel','pointerleave'])rail.addEventListener(name,()=>{dragging=false;rail.classList.remove('dragging')});
   rail.addEventListener('click',e=>{if(moved){e.preventDefault();moved=false}},true);
  }
- function initStitch(){const target=$('.v3-collections');if(!target)return;
+ function initStitch(){const target=$('.rs-framer .v3-featured')||$('.v3-collections');if(!target)return;
   target.insertAdjacentHTML('beforebegin',`<section class="v4-stitch-section"><div class="v3-shell v4-stitch-inner"><div class="v4-stitch-figure"><img class="v4-stitch-img" loading="lazy" src="assets/embroidery-butterfly.webp" alt="لقطة مقربة لتطريز فراشة مزينة باللؤلؤ والكريستال من أعمال روميساء"><svg class="v4-stitch-svg" viewBox="0 0 290 340" aria-hidden="true"><path d="M30 292 C38 245 76 220 113 222 C172 224 176 165 150 143 C121 118 69 135 80 181 C90 221 135 213 154 181 C194 109 186 75 215 40 C224 24 253 32 257 52 C264 87 232 92 204 78 C174 63 148 88 153 127 C161 190 228 200 260 168"/><path class="v4-stitch-needle" d="M257 52 L279 8"/></svg><div class="v4-stitch-label">THE CRAFT / HANDS & HEART</div></div><div class="v4-stitch-copy"><span class="section-num">03 — THE EMBROIDERY EDIT</span><h2>من خيط بسيط...<br><em>تفاصيل بتعيش.</em></h2><p>كل غرزة لها إيقاع، وكل حبة لؤلؤ ليها مكان. بصّي عن قرب للتفاصيل اللي بتخلي القطعة اليدوية مختلفة.</p><a class="underlink" href="shop.html?category=${encodeURIComponent('تطريز')}">استكشفي أعمال التطريز <span>↗</span></a></div></div></section>`);
  }
  function initCustomPreview(){const intro=$('.custom-intro');if(!intro)return;
